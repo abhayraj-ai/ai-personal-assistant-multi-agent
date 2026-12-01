@@ -1,5 +1,7 @@
 # OmniAssist: All-in-One AI Personal Assistant
 
+[![CI](https://github.com/abhayraj-ai/ai-personal-assistant-multi-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/abhayraj-ai/ai-personal-assistant-multi-agent/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **Imagine an assistant that seamlessly manages your emails 📧, schedule 📅, to-do lists ✅, Slack messages 💬, conducts online research 🔍, and even answers questions from your files—all through your favorite messaging apps. Welcome to OmniAssist!**
 
 **That's EXACTLY what this AI Personal Assistant does! 🤖✨**
@@ -278,3 +280,11 @@ By following these steps, you'll successfully set up your Telegram bot with the 
 ### Usage
 
 **Communicating with the Assistant**: Simply send a message to your configured communication channel (Telegram, Slack channel, or WhatsApp), and the assistant will analyze the message, delegate the tasks to the appropriate sub-agents, and report back to you with the results.
+
+## Security
+
+Please report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
+
+## License
+
+MIT. See [LICENSE](LICENSE).
